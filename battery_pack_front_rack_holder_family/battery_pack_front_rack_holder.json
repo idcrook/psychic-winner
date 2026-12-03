@@ -2,9 +2,9 @@
     "fileFormatVersion": "1",
     "parameterSets": {
         "New set 1": {
-            "DEFAULT_POWERBANK_KIND": "original_set",
+            "DEFAULT_POWERBANK_KIND": "Mp_20k",
             "INCLUDE_TIERED_SLEEVE": "true",
-            "RENDER_FOR_PRINT": "false",
+            "RENDER_FOR_PRINT": "true",
             "base_thickness": "4",
             "wall_gap": "0.80000000000000004",
             "wall_thickness": "3.2000000000000002"

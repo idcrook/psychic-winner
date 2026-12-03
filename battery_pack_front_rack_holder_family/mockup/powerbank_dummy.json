@@ -66,6 +66,28 @@
             "powerbank__thickness": "17",
             "powerbank__width": "69",
             "side_corner_radius1": "10"
+        },
+        "New set 1": {
+            "DEVELOPING_powerbank_dummy": "true",
+            "button__center_from_top": "15",
+            "button__extension": "0.10000000000000001",
+            "button__height": "11",
+            "button__thickness": "7",
+            "face_corner_radius": "12.5",
+            "lcd__has_lcd": "false",
+            "lcd__height": "20",
+            "lcd__midline_from_top": "16",
+            "lcd__width": "20",
+            "led__extension": "0.10000000000000001",
+            "led__has_leds": "true",
+            "led__midline_from_top": "15",
+            "led__number_of": "4",
+            "led__radius": "0.5",
+            "led__span": "11",
+            "powerbank__height": "139.69999999999999",
+            "powerbank__thickness": "29.300000000000001",
+            "powerbank__width": "67.599999999999994",
+            "side_corner_radius1": "5"
         }
     }
 }
